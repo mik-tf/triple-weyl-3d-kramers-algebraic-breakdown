@@ -1,0 +1,64 @@
+=== toolchain ===
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== lake build ===
+⚠ [18250/18258] Replayed TripleWeyl.KramersScalar
+warning: TripleWeyl/KramersScalar.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18258] Ran TripleWeyl.KramersScalar:irArts
+warning: TripleWeyl/KramersScalar.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18258] Replayed TripleWeyl.SixthPower
+warning: TripleWeyl/SixthPower.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18258] Ran TripleWeyl.SixthPower:irArts
+warning: TripleWeyl/SixthPower.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18258] Replayed TripleWeyl.InverseJensen
+warning: TripleWeyl/InverseJensen.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18258] Ran TripleWeyl.InverseJensen:irArts
+warning: TripleWeyl/InverseJensen.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18258 jobs).
+=== AxiomsCheck ===
+'TripleWeyl.kramers_scalar_2x2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleWeyl.triple_weyl_kramers_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleWeyl.triple_weyl_sixth_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleWeyl.inverse_jensen_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean-challenge-check ===
+{
+  "ok": true,
+  "challenge": "Challenge.lean",
+  "sha256": "5b0fdb3d14c63bda0ff0d8b55ef0942d61baff3a966a3354c7fd47918517c583",
+  "lines": 96,
+  "theorems": [
+    "TripleWeyl.kramers_scalar_2x2",
+    "TripleWeyl.triple_weyl_kramers_symbol",
+    "TripleWeyl.triple_weyl_sixth_power",
+    "TripleWeyl.inverse_jensen_cs"
+  ],
+  "modules": [
+    "TripleWeyl"
+  ],
+  "axioms": {
+    "TripleWeyl.kramers_scalar_2x2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TripleWeyl.triple_weyl_kramers_symbol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TripleWeyl.triple_weyl_sixth_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TripleWeyl.inverse_jensen_cs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
+=== leanchecker ===
+KramersScalar: OK
+SixthPower: OK
+InverseJensen: OK

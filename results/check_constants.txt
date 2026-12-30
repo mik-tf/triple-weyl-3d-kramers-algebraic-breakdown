@@ -1,0 +1,31 @@
+[1] Symbolic verification (SymPy exact zero-residual)
+  Symbolic 2x2 Kramers scalar, 4x4 cubic symbol & dispersion: PASS (0 residual)
+  Symbolic sixth-power inversion X^6 mod v^3 = 1 + 6*b*v + (21*b^2 + 6*A*c1)*v^2: PASS
+
+[2] 50-digit mpmath verification for Gaussian U(x) = exp(-|x|^2), D = 1
+  M       = 5.56832799683170785
+  c0      = 0.111582106588773332
+  A       = 1.10707666063107109
+  b       = -1.46534302040336569
+  c1_cov  = 0.428923831594754483
+  Scalar ket <f0, K(E) f0> convergence:
+    eps=1e-4 : diff-b=-1.373360646421, (diff-b-b_ex)/t=0.42694436
+    eps=1e-8 : diff-b=-1.445439314766, (diff-b-b_ex)/t=0.4288123388
+    eps=1e-12: diff-b=-1.461053834287, (diff-b-b_ex)/t=0.4289186117
+    eps=1e-16: diff-b=-1.464418932543, (diff-b-b_ex)/t=0.4289235892
+    eps=1e-20: diff-b=-1.465143931602, (diff-b-b_ex)/t=0.4289238203
+    eps=1e-24: diff-b=-1.46530012802, (diff-b-b_ex)/t=0.4289238311
+
+[3] Direct s=0 Schur term c1_Schur and full 4x4 Birman-Schwinger spectrum (pure NumPy + mpmath)
+  ||(Q B f0)_+||^2 = 0.0433470030 (analytic-kz alt: 0.0433470032)
+  ||(B f0)_-up||^2 = 0.0079145985 (analytic-kz alt: 0.0079145984)
+  ||(B f0)_-dn||^2 = 0.0001775958 (analytic-kz alt: 0.0001775958)
+  c1_schur         = 0.0464639886 (analytic-kz alt: 0.0464639886)
+  c1_total         = 0.4753878202 (analytic-kz alt: 0.4753878202)
+  (m=0,3)-sector SVD eps=1e-03: lam1=    2.1845964, b_est=-1.3162874, c1_est=+0.471355, v2_sector=4.944663
+  (m=0,3)-sector SVD eps=1e-04: lam1=    3.7750047, b_est=-1.3635899, c1_est=+0.472296, v2_sector=4.912803
+  (m=0,3)-sector SVD eps=1e-05: lam1=    6.1465583, b_est=-1.3958672, c1_est=+0.473333, v2_sector=4.907436
+  (m=0,3)-sector SVD eps=1e-06: lam1=    9.6528134, b_est=-1.4179532, c1_est=+0.473899, v2_sector=4.906575
+  Three-term inversion check at v=0.002: 1/v=500.00000000, A/t+b+c1*t=499.99985604, rel_err=2.88e-07
+
+ALL CONSTANTS CHECKS PASSED

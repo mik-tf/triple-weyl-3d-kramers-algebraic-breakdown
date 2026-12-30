@@ -1,0 +1,32 @@
+{
+  "title": "Kramers-Protected Algebraic Weak-Coupling Law, Next-Order Covariance Coefficient, and Long-Range Breakdown in a Three-Dimensional Massive Triple-Weyl Semimetal",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/triple-weyl-3d-kramers-algebraic-breakdown",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We study discrete gap eigenvalues of the four-component three-dimensional massive triple-Weyl operator H(v) = (p_x^3 - 3 p_x p_y^2) tau_x sigma_x + (3 p_x^2 p_y - p_y^3) tau_x sigma_y + p_z tau_x sigma_z + D tau_z - v U(x,y,z) I_4 (D &gt; 0, v &gt; 0). First, intrinsic spin-1/2 time-reversal T = (I_tau kron i sigma_y) K (T^2 = -I_4) commutes with H(v) for every real scalar U without spatial symmetry, forcing even multiplicity and zero spin-Gram splitting identically. Second, for bounded nonzero U &gt;= 0 with finite fourth moment, (-D, 0] is empty for v ess sup |U| &lt; D, exactly one Kramers pair emerges near +D at small v, and t = (D - E)^{1/6} satisfies 1/v = A t^{-1} + b + c_1 t + o(t) with b &lt; 0 and explicit covariance-plus-Schur coefficient c_1. Third, for U(x) = (1 + max(|x_perp|, |z|^{1/3}))^{-beta} with 5 &lt; beta &lt; 6, U lies in L^1(R^3) intersect L^inf(R^3) yet binds infinitely many levels for every v &gt; 0.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "triple-Weyl semimetal",
+    "Birman-Schwinger operator",
+    "Kramers degeneracy",
+    "weak-coupling bound states",
+    "anisotropic dispersion",
+    "Schur complement",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

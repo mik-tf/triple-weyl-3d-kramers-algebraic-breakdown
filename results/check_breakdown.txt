@@ -1,0 +1,21 @@
+[1] Exact L^1(R^3) norm for U(x) = (1 + max(|x_perp|, |z|^{1/3}))^{-beta}, beta=5.5
+  ||U||_L1 exact (512*pi/63) = 25.53167362917419
+  ||U||_L1 quadrature        = 25.53167362917419, ||U||_Linf = 1.0
+
+[2] Exact anisotropic scaled-annulus Rayleigh quotient R^{6-beta} divergence (beta=5.5)
+  Exact C^3 bump kinetic form <phi_0, q(p) phi_0> = 1471.300503
+  R=  2.0, eps=D-E=7.843e-03: ||f_R||^2=1.6775552898e+04, RQ_lb=0.000005, RQ_lb/R^0.5=0.000004
+  R=  4.0, eps=D-E=1.221e-04: ||f_R||^2=4.6669686629e+05, RQ_lb=0.000012, RQ_lb/R^0.5=0.000006
+  R=  8.0, eps=D-E=1.907e-06: ||f_R||^2=1.6282240703e+07, RQ_lb=0.000022, RQ_lb/R^0.5=0.000008
+  R= 16.0, eps=D-E=2.980e-08: ||f_R||^2=6.4394982996e+08, RQ_lb=0.000035, RQ_lb/R^0.5=0.000009
+  R= 32.0, eps=D-E=4.657e-10: ||f_R||^2=2.7209239390e+10, RQ_lb=0.000054, RQ_lb/R^0.5=0.000009
+  R= 64.0, eps=D-E=7.276e-12: ||f_R||^2=1.1894412962e+12, RQ_lb=0.000078, RQ_lb/R^0.5=0.000010
+  R=128.0, eps=D-E=1.137e-13: ||f_R||^2=5.2899771990e+13, RQ_lb=0.000113, RQ_lb/R^0.5=0.000010
+  N=5 strictly separated C^3 bumps in S_1 at common scale R: C_N = sum <phi_{0,j}, q phi_{0,j}> = 624269673.005
+    R= 16.0, s=R^-6=5.960e-08: lower-bound estimate mu_5(K(E_R)) >= 3.9306e-11 (R^0.5 scaling)
+    R= 64.0, s=R^-6=1.455e-11: lower-bound estimate mu_5(K(E_R)) >= 8.6079e-11 (R^0.5 scaling)
+    R=256.0, s=R^-6=3.553e-15: lower-bound estimate mu_5(K(E_R)) >= 1.7615e-10 (R^0.5 scaling)
+    Estimated sufficient scale for mu_5 > 1 (from quadrature C_N): R > 1.635e+24
+  Anisotropic first-moment tail ratio ([1e3,1e4]/[1e2,1e3]): 3.2118 (expected ~3.16)
+
+ALL BREAKDOWN CHECKS PASSED

@@ -1,0 +1,23 @@
+# Boundary-Hypothesis Adversarial Scan (MT-425)
+
+Paper: Kramers-Protected Algebraic Weak-Coupling Law, Next-Order Covariance Coefficient, and Long-Range Breakdown in a Three-Dimensional Massive Triple-Weyl Semimetal
+Date: 2026-12-30
+
+1. Theorem 1.1 (Intrinsic Kramers degeneracy without spatial symmetry):
+   - Hypothesis U in L^infinity(R^3; R) (real bounded scalar potential, no spatial symmetry): tested on asymmetric three-bump potential U(x,y,z) in code/check_kramers_3d.py at fixed E = 0.999 on a 21^3 odd-grid FFT; top two Kramers pairs retain relative splitting < 1.0e-13 with |<psi1, T psi1>| < 1.0e-13 and ||(K - lam1) T psi1|| / lam1 < 1.0e-12.
+   - Edge check: complex non-real U breaks K-commutation; non-scalar spin-dependent V breaks J2 * conj(H2) = H2 * J2 unless T-invariant. Explicitly scoped to real bounded scalar U.
+   - Status: PASS
+
+2. Theorem 1.2 (Localized two-state count and three-term algebraic expansion):
+   - Hypotheses: D > 0, U >= 0, M = int U > 0, int (1 + |x|^4) U < inf, U in L^infinity.
+   - Boundary checks:
+     (a) Lower-gap exclusion (-D, 0] is guaranteed by v * ||U||_inf < D (checked at E = 0 in code/check_kramers_3d.py: max eig K(0) = 0.241244 <= max_grid(U)/D = 1.193462 <= ||U||_inf/D; sufficient continuum exclusion upper bound D/||U||_inf < 0.817045390 < 0.8171 from witness sample).
+     (b) Fourth-moment localization: if weakened to L^1 intersect L^infinity (Theorem 1.3, beta in (5,6)), infinitely many bound states appear near +D for every v > 0 and b diverges.
+     (c) Nonzero U >= 0 with 0 < M < inf: forces b < 0 strictly (since |U_hat(k)|^2 < M^2 on a positive-measure set as k -> inf).
+     (d) Rank-two Schur term c1_Schur >= 0 verified in double precision across two independent quadratures (2D Gauss-Legendre 0.0464639886, analytic-kz Hermite-Laguerre 0.0464639886; c1_total = 0.4753878202), consistent with (m=0,3)-sector 4x4 SVD convergence at eps = 1e-6 (c1_est = 0.473899, residual -0.00149 consistent with O(t) = O(0.1) remainder). Global 1/(q+s) integral at s = 1/7 verified in 50-digit mpmath to 1e-40 tolerance.
+   - Status: PASS
+
+3. Theorem 1.3 (Long-range breakdown under mere L^1 intersect L^infinity):
+   - Hypothesis 5 < beta < 6: beta > 5 ensures U_beta in L^1(R^3) (verified to 40-digit mpmath precision as 512*pi/63 = 25.53167363 for beta = 5.5 in code/check_breakdown.py); beta < 6 ensures R^{6-beta} -> +inf as R -> inf (numerical quadrature lower-bound estimates using C^3 zero-extended bumps across R in [2, 128] and 5 strictly separated C^3 bumps in S_1 at common scale R = 16, 64, 256, with R^{0.5} scaling).
+   - Edge check: beta <= 5 exits L^1(R^3); at beta = 6, -b diverges logarithmically while bound-state count stays outside the trial-quotient hypothesis (explicitly scoped in Concluding remarks).
+   - Status: PASS

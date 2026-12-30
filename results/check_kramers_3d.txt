@@ -1,0 +1,13 @@
+[1] 3D FFT Kramers Degeneracy & 2-State Isolation on Asymmetric 3-Bump U
+  Grid: 21x21x21, fixed E = 0.999 (eps = 0.001)
+  Top 4 BS eigenvalues at E=0.999: [18.9171488991, 18.9171488991, 0.417281805, 0.417281805]
+  Fixed-energy grid crossing couplings v_j(E=0.999): [0.052862, 0.052862, 2.396462, 2.396462]
+  Kramers pair 1-2 and 3-4 rel splittings: < 1.0e-13 (PASS)
+  |<psi_1, T psi_1>| < 1.0e-13, ||(K - lam1) T psi_1||/lam1 < 1.0e-12 (PASS)
+
+[2] Lower-Gap (-D, 0] Positive Spectral Bound Check
+  21^3 grid max(U) = 1.193462, witness lower bound on ||U||_inf = 1.2239222121
+  max eig K(0)     = 0.241244 <= max_grid(U)/D = 1.193462 <= ||U||_inf/D
+  Sufficient continuum exclusion bound D/||U||_inf < 0.817045390 (witness reciprocal 0.817045389; < 0.8171), 21^3 grid ratio = 0.837899
+
+ALL 3D KRAMERS CHECKS PASSED
