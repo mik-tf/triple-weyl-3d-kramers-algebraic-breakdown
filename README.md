@@ -2,9 +2,11 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
 
-(DOI to be added)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822314.svg)](https://doi.org/10.5281/zenodo.25822314)
+
+(DOI: [10.5281/zenodo.25822314](https://doi.org/10.5281/zenodo.25822314))
 
 Spectral analysis, Lean 4 formalization, and pure-Python verification for the four-component three-dimensional massive triple-Weyl Hamiltonian `H(v) = (p_x^3 - 3 p_x p_y^2) tau_x sigma_x + (3 p_x^2 p_y - p_y^3) tau_x sigma_y + p_z tau_x sigma_z + D tau_z - v U(x,y,z) I_4` (`D > 0`, `v > 0`).
 

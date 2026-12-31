@@ -2,7 +2,7 @@
 title: "Kramers-Protected Algebraic Weak-Coupling Law, Next-Order Covariance Coefficient, and Long-Range Breakdown in a Three-Dimensional Massive Triple-Weyl Semimetal"
 author: "Michaël Perreault"
 description: "For a 3D doubled cubic Dirac triple-Weyl Hamiltonian with real scalar well -vU, intrinsic spin-1/2 Kramers symmetry forces even multiplicity for gap eigenvalues without spatial symmetry, fourth-moment decay yields a sixth-power expansion with covariance-Schur coefficient c1, and L1 intersect L-infinity tails at beta in (5,6) bind infinitely many states."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 81Q10, 81Q15, 35P15, 47A10, 47B10.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822314](https://doi.org/10.5281/zenodo.25822314). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -293,7 +293,7 @@ Two scope boundaries apply to these results. Our weak-coupling expansion in Theo
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/triple-weyl-3d-kramers-algebraic-breakdown; the archived DOI is added in version 1.0.1. Run without `scipy` and verify Lean via:
+The code and data are archived at https://github.com/mik-tf/triple-weyl-3d-kramers-algebraic-breakdown (DOI: 10.5281/zenodo.25822314). Run without `scipy` and verify Lean via:
 
 ```bash
 python3 -B code/run_all.py

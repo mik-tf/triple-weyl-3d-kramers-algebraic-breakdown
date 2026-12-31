@@ -2,7 +2,7 @@
 title: "Why Flat Cubic Electrons Trap Bound Pairs Even Without Symmetry"
 author: "Michaël Perreault"
 description: "A plain-English introduction to Kramers-protected algebraic bound-state formation, the covariance-plus-Schur correction, and the breakdown of fourth-moment localization in a massive triple-Weyl semimetal."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** triple-Weyl semimetal, bound states, Kramers degeneracy, weak coupling, anisotropic dispersion.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822314](https://doi.org/10.5281/zenodo.25822314). Preprint. CC BY 4.0.*
 
 # From linear Weyl cones to flat cubic floors {#sec.intro}
 
